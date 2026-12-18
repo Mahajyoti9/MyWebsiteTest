@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+    const marks = [35, 45, 60, 75, 90];
+
+    // 1. forEach() - Display every mark
+    console.log("Using forEach:");
+
+    marks.forEach(function(mark) {
+        console.log(mark);
+    });
+
+    // 2. map() - Add 5 marks to every student
+    const updatedMarks = marks.map(function(mark) {
+        return mark + 5;
+    });
+
+    console.log("Using map:", updatedMarks);
+
+    // 3. filter() - Get marks greater than 50
+    const passedStudents = marks.filter(function(mark) {
+        return mark > 50;
+    });
+
+    console.log("Using filter:", passedStudents);
+
+    // 4. reduce() - Calculate total marks
+    const total = marks.reduce(function(sum, mark) {
+        return sum + mark;
+    }, 0);
+
+    console.log("Using reduce:", total);
+
+    // 5. includes() - Check whether 90 exists
+    const result = marks.includes(90);
+
+    console.log("Using includes:", result);
+
+        
+    </script>
+</body>
+</html>

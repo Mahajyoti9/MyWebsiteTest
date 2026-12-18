@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<body>
+    <script>
+        const marks=[45,55,50,45,33];
+
+        let arrayMap=marks.map(mark=>mark+5);
+        console.log(arrayMap);
+
+        let arrayFilter=marks.filter(mark=>mark>50);
+        console.log(arrayFilter);
+
+        let sum=marks.reduce((sum,mark)=>sum+mark);
+        console.log(sum);
+
+        let find=marks.find(mark=> mark===33);
+        console.log(find);
+
+        let findIndex=marks.findIndex(mark=> mark===33);
+        console.log(findIndex);
+
+        let hasEven=marks.some(mark => mark%2 === 0);
+        console.log(hasEven);//true or false
+
+        let Firstdiv=marks.every(mark => mark>60 );
+        console.log(Firstdiv);
+
+        marks.forEach(mark=> console.log(mark));
+
+
+    </script>
+</body>
+</html>
